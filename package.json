@@ -62,12 +62,12 @@
   "license": "MIT",
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "^1.66.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@estruyf/github-actions-reporter": "^1.14.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
     "webqualityanalyzer": "github:adrianjiga/WebQualityAnalyzer"
   }
